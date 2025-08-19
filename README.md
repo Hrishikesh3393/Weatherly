@@ -2,9 +2,6 @@
 
 This **Weather Forecast App** is a dynamic and user-friendly application built with React. It allows users to search and view real-time weather conditions for any city, including detailed weather descriptions. The app fetches accurate data from an external API to provide up-to-date information.
 
-🌐 **Live Demo**: [View Weather App](https://wonderlustt.netlify.app/)
-
----
 
 ## 🛠️ Features
 
