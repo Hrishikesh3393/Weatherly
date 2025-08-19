@@ -16,7 +16,7 @@ This **Weather Forecast App** is a dynamic and user-friendly application built w
 
 - **Frontend**: React.js, CSS
 - **API**: [OpenWeather API](https://openweathermap.org/)
-- **Hosting**: Netlify
+  
 
 ---
 
